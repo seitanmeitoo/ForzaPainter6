@@ -2,21 +2,16 @@
 
 # Forza Painter 6
 
-[![Build](https://github.com/seitanmeitoo/ForzaPainter6/actions/workflows/build.yml/badge.svg)](https://github.com/seitanmeitoo/ForzaPainter6/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/github/license/seitanmeitoo/ForzaPainter6)](../../LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/seitanmeitoo/ForzaPainter6)](https://github.com/seitanmeitoo/ForzaPainter6/releases/latest)
 
-Outil qui convertit une image en formes géométriques (rectangles + ellipses tournées) et les amène dans l'éditeur de vinyles de **Forza Horizon 6** — soit en exportant un JSON, soit en les **injectant directement dans la mémoire du jeu**.
+Outil qui convertit une image en formes géométriques (rectangles + ellipses tournées) et les exporte en JSON pour l'éditeur de vinyles de **Forza Horizon 6**.
 
-> Application **native Windows en C pur** : un seul `.exe` autonome, GUI Nuklear + GDI, génération CPU multi-thread, aucune dépendance runtime. L'implémentation Python d'origine est conservée dans [legacy/](../../legacy/) à titre de référence.
+> Cette branche garde l'implémentation Python d'origine, dans [legacy/](../../legacy/).
 
 ## État
 
 | Étape | Statut |
 |---|---|
-| Génération image → formes + GUI (natif C) | ✅ fait |
-| Export JSON FH6 | ✅ fait |
-| **Injection mémoire FH6 (étape 2)** | ✅ fait |
 | Génération Python + GUI Tkinter (étape 1) | ✅ archivée dans [legacy/](../../legacy/) |
 
 ## Fonctionnalités
@@ -31,21 +26,7 @@ Outil qui convertit une image en formes géométriques (rectangles + ellipses to
 - Génération en arrière-plan avec preview live et progression
 
 ### Amener les formes dans FH6
-- **Export JSON** compatible FH6 / forza-painter (`Exporter JSON FH6...`)
-- **Injection mémoire directe (étape 2)** : écrit les formes dans le processus du jeu via `WriteProcessMemory`, sans saisie manuelle. Localise le groupe de vinyles dynamiquement (empreinte de sphères + fallback RTTI) et **valide avant d'écrire** (refuse si pas de candidat fiable, pour ne pas corrompre l'état du jeu). Offsets confirmés sur FH6 build 354.221, surchargeables sans recompiler.
-
-## Build & lancement
-
-Pré-requis : **MSYS2 UCRT64** avec GCC. Depuis le shell MSYS2 UCRT64 :
-
-```bash
-cd native
-make release      # produit ./vinyl-painter.exe (GUI, optimisé -O3 + LTO)
-make run          # lance l'exe
-make debug        # build console avec symboles (prints visibles)
-```
-
-Détails (windres, icône, manifest DPI) dans [native/README.md](native/README.md).
+- **Export JSON** compatible FH6 / forza-painter
 
 ## Version Python (legacy)
 

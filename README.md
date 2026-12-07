@@ -2,21 +2,16 @@
 
 # Forza Painter 6
 
-[![Build](https://github.com/seitanmeitoo/ForzaPainter6/actions/workflows/build.yml/badge.svg)](https://github.com/seitanmeitoo/ForzaPainter6/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/github/license/seitanmeitoo/ForzaPainter6)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/seitanmeitoo/ForzaPainter6)](https://github.com/seitanmeitoo/ForzaPainter6/releases/latest)
 
-Tool that converts an image into geometric shapes (rectangles + rotated ellipses) and brings them into the **Forza Horizon 6** livery editor — either by exporting a JSON file, or by **injecting them directly into the game's memory**.
+Tool that converts an image into geometric shapes (rectangles + rotated ellipses) and exports them as a JSON file for the **Forza Horizon 6** livery editor.
 
-> **Native Windows app written in pure C**: a single standalone `.exe`, Nuklear + GDI GUI, multi-threaded CPU generation, no runtime dependency. The original Python implementation is kept in [legacy/](legacy/) for reference.
+> This branch keeps the original Python implementation, in [legacy/](legacy/).
 
 ## Status
 
 | Step | Status |
 |---|---|
-| Image → shapes generation + GUI (native C) | ✅ done |
-| FH6 JSON export | ✅ done |
-| **FH6 memory injection (step 2)** | ✅ done |
 | Python generation + Tkinter GUI (step 1) | ✅ archived in [legacy/](legacy/) |
 
 ## Features
@@ -31,21 +26,7 @@ Tool that converts an image into geometric shapes (rectangles + rotated ellipses
 - Background generation with live preview and progress
 
 ### Getting shapes into FH6
-- **JSON export** compatible with FH6 / forza-painter (`Export FH6 JSON...`)
-- **Direct memory injection (step 2)**: writes the shapes into the game process via `WriteProcessMemory`, no manual input needed. Locates the livery group dynamically (sphere fingerprint + RTTI fallback) and **validates before writing** (refuses if no reliable candidate is found, to avoid corrupting game state). Offsets confirmed on FH6 build 354.221, overridable without recompiling.
-
-## Build & run
-
-Requirements: **MSYS2 UCRT64** with GCC. From the MSYS2 UCRT64 shell:
-
-```bash
-cd native
-make release      # produces ./vinyl-painter.exe (GUI, optimized -O3 + LTO)
-make run          # launches the exe
-make debug        # console build with symbols (prints visible)
-```
-
-Details (windres, icon, DPI manifest) in [native/README.md](native/README.md).
+- **JSON export** compatible with FH6 / forza-painter
 
 ## Python version (legacy)
 
