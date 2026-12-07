@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This branch is frozen.** It keeps the original Python version of Forza Painter 6, and it is no longer maintained. A rewrite in Rust is in progress: see the [repository home page](https://github.com/seitanmeitoo/ForzaPainter6).
+
 **🇬🇧 English** | [🇫🇷 Français](docs/fr/README.md)
 
 # Forza Painter 6
