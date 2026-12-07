@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This branch is frozen.** It keeps the C version of Forza Painter 6 as released in v1.0.2, and it is no longer maintained. A rewrite in Rust is in progress: see the [repository home page](https://github.com/seitanmeitoo/ForzaPainter6).
+>
+> Memory injection is discontinued. Reason: the strengthened anti-cheat in Forza Horizon 6, announced on December 3, 2026. As a precaution, future versions no longer include it. v1.0.2 still contains it, unmaintained and untested.
+>
+> The rest of this page describes v1.0.2 as it was released, memory injection included.
+
 **🇬🇧 English** | [🇫🇷 Français](docs/fr/README.md)
 
 # Forza Painter 6
