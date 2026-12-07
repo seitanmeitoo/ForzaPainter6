@@ -1,5 +1,3 @@
-**🇬🇧 English** | [🇫🇷 Français](docs/fr/CHANGELOG.md)
-
 # Changelog
 
 All notable changes to the **Forza Painter 6** project since the beginning.
@@ -7,6 +5,20 @@ All notable changes to the **Forza Painter 6** project since the beginning.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 The project does not use semantic versioning; entries are grouped by date and
 follow the **step**/**phase** breakdown, which is indicative only.
+
+---
+
+## 2026-12-08 - Rust rewrite announced, C and Python versions frozen
+
+### Changed
+- A rewrite in Rust is in progress.
+- The C version (v1.0.2) and the Python version are frozen and no longer maintained. They stay available on the `legacy-c` and `legacy-python` branches.
+
+### Deprecated
+- Memory injection is discontinued. Reason: the strengthened anti-cheat in Forza Horizon 6, announced on December 3, 2026. As a precaution, future versions no longer include it. v1.0.2 still contains it, unmaintained and untested.
+
+### Removed
+- The French translation of the documentation, which is no longer maintained.
 
 ---
 

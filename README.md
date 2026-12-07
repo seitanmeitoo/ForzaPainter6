@@ -1,10 +1,13 @@
-**🇬🇧 English** | [🇫🇷 Français](docs/fr/README.md)
-
 # Forza Painter 6
 
 [![Build](https://github.com/seitanmeitoo/ForzaPainter6/actions/workflows/build.yml/badge.svg)](https://github.com/seitanmeitoo/ForzaPainter6/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/github/license/seitanmeitoo/ForzaPainter6)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/seitanmeitoo/ForzaPainter6)](https://github.com/seitanmeitoo/ForzaPainter6/releases/latest)
+
+> [!IMPORTANT]
+> **A rewrite in Rust is in progress.** The C version (v1.0.2) and the Python version are frozen and no longer maintained. Each one stays available on its own branch: [`legacy-c`](https://github.com/seitanmeitoo/ForzaPainter6/tree/legacy-c) and [`legacy-python`](https://github.com/seitanmeitoo/ForzaPainter6/tree/legacy-python). Until the first Rust release, this page still describes v1.0.2.
+>
+> Memory injection is discontinued. Reason: the strengthened anti-cheat in Forza Horizon 6, announced on December 3, 2026. As a precaution, future versions no longer include it. v1.0.2 still contains it, unmaintained and untested.
 
 Tool that converts an image into geometric shapes (rectangles + rotated ellipses) and brings them into the **Forza Horizon 6** livery editor — either by exporting a JSON file, or by **injecting them directly into the game's memory**.
 
@@ -12,12 +15,12 @@ Tool that converts an image into geometric shapes (rectangles + rotated ellipses
 
 ## Status
 
-| Step | Status |
+| Part | Status |
 |---|---|
-| Image → shapes generation + GUI (native C) | ✅ done |
-| FH6 JSON export | ✅ done |
-| **FH6 memory injection (step 2)** | ✅ done |
-| Python generation + Tkinter GUI (step 1) | ✅ archived in [legacy/](legacy/) |
+| Rust rewrite | In progress |
+| C version, v1.0.2: generation, GUI, FH6 JSON export | Frozen, see [`legacy-c`](https://github.com/seitanmeitoo/ForzaPainter6/tree/legacy-c) |
+| FH6 memory injection, v1.0.2 | Discontinued, unmaintained and untested |
+| Python version | Frozen, see [`legacy-python`](https://github.com/seitanmeitoo/ForzaPainter6/tree/legacy-python) |
 
 ## Features
 
@@ -32,7 +35,7 @@ Tool that converts an image into geometric shapes (rectangles + rotated ellipses
 
 ### Getting shapes into FH6
 - **JSON export** compatible with FH6 / forza-painter (`Export FH6 JSON...`)
-- **Direct memory injection (step 2)**: writes the shapes into the game process via `WriteProcessMemory`, no manual input needed. Locates the livery group dynamically (sphere fingerprint + RTTI fallback) and **validates before writing** (refuses if no reliable candidate is found, to avoid corrupting game state). Offsets confirmed on FH6 build 354.221, overridable without recompiling.
+- **Direct memory injection (step 2, discontinued, see above)**: writes the shapes into the game process via `WriteProcessMemory`, no manual input needed. Locates the livery group dynamically (sphere fingerprint + RTTI fallback) and **validates before writing** (refuses if no reliable candidate is found, to avoid corrupting game state). Offsets confirmed on FH6 build 354.221, overridable without recompiling.
 
 ## Build & run
 
