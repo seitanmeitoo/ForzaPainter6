@@ -1,5 +1,3 @@
-**🇬🇧 English** | [🇫🇷 Français](../docs/fr/native/README.md)
-
 # Forza Painter 6 (native C rewrite)
 
 Native Windows implementation in pure C. No external runtime dependency — a single standalone `.exe`.

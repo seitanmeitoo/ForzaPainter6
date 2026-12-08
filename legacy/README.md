@@ -1,5 +1,3 @@
-**🇬🇧 English** | [🇫🇷 Français](../docs/fr/legacy/README.md)
-
 # Forza Painter 6 (legacy Python), formerly vinyl-painter
 
 Python tool that converts an image into geometric shapes (rectangles + rotated ellipses) and exports a JSON file compatible with the **Forza Horizon 6** livery editor.

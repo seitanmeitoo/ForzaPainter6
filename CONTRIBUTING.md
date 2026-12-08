@@ -1,5 +1,3 @@
-**🇬🇧 English** | [🇫🇷 Français](docs/fr/CONTRIBUTING.md)
-
 # Contributing
 
 Forza Painter 6 is maintained by a single person as a hobby project. Issues and pull requests are welcome, but review may take a while.
